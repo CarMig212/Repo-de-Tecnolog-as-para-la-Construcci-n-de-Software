@@ -20,4 +20,8 @@ Repositorio para la Experiencia Educativa Tecnologías para la Construcción de 
 
 **Bloque 3: Patrones estructurales**
 
-- `DecoratorOmarM`, `DecoratorPractica`, `AdapterAltair`, `Composite`, `Bridge`, `Flyweight`
+- `DecoratorOmarM`, `DecoratorPractica`, `AdapterAltair`, `CompositeVanessa`, `BridgeOmarRuiz`, `FlyweightRafita`
+
+**Bloque 4: Patrones de comportamiento**
+
+- `IteratorMiguel` (Java)
