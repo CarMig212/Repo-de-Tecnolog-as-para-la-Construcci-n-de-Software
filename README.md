@@ -12,11 +12,11 @@ Repositorio para la Experiencia Educativa Tecnologías para la Construcción de 
   - Abierto/cerrado: `PrincipioAbiertoCerradoFabian` (C#), `PrincipioAbiertoCerradoJustin` (Java)
   - Sustitución de Liskov: `PrincipioSustitucionLiskovEvelyn` (Java)
   - Segregación de interfaces: `PrincipioSegregacionInterfacesBugatti` (Java)
-  - Inversión de dependencias: `PrincipioInversionDependencias` (Go)
+  - Inversión de dependencias: `PrincipioInversionDependenciasSanjiKatia` (Go)
 
 **Bloque 2: Patrones creacionales**
 
-- `Singleton`, `FactoryMethod`, `Prototype`, `Builder`
+- `SingletonRafaVaughan`, `FactoryMethodPamAlexa`, `BuilderRittDiony`, `PrototypeMacarioMeza`
 
 **Bloque 3: Patrones estructurales**
 
