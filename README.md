@@ -8,16 +8,16 @@ Repositorio para la Experiencia Educativa Tecnologías para la Construcción de 
 - Herencia simple y múltiple: `HerenciaDiego` (C++), `HerenciaOmarM` (Python)
 - Polimorfismo: `PolimorfismoMateos` (Java), `PolimorfismoAltair` (C++, Java, C#, Python)
 - SOLID:
-  - SRP: `PrincipioResponsabilidadUnicaPako` (Ruby), `Bloque1/SOLID/SRP/OmarGuero` (TypeScript)
-  - OCP: `Bloque1/SOLID/OCP` (Fabian en C#, Justin en Java)
-  - Liskov: `Bloque1/SOLID/Liskov/Evelyn` (Java)
-  - Segregación de interfaces: `Bloque1/SOLID/Segregacion_Interfaces/Bugatti` (Java)
-  - Inversión de dependencias: `Bloque1/SOLID/DIP` (Go)
+  - Responsabilidad única: `PrincipioResponsabilidadUnicaPako` (Ruby), `PrincipioResponsabilidadUnicaOmarRuiz` (TypeScript)
+  - Abierto/cerrado: `PrincipioAbiertoCerradoFabian` (C#), `PrincipioAbiertoCerradoJustin` (Java)
+  - Sustitución de Liskov: `PrincipioSustitucionLiskovEvelyn` (Java)
+  - Segregación de interfaces: `PrincipioSegregacionInterfacesBugatti` (Java)
+  - Inversión de dependencias: `PrincipioInversionDependencias` (Go)
 
-**Bloque 2: Patrones creacionales** (`Bloque2/Patrones_Creacionales`)
+**Bloque 2: Patrones creacionales**
 
-- Singleton, Factory Method, Prototype, Builder
+- `Singleton`, `FactoryMethod`, `Prototype`, `Builder`
 
-**Bloque 3: Patrones estructurales** (`Bloque3/Patrones_Estructurales`)
+**Bloque 3: Patrones estructurales**
 
-- Decorator, Adapter, Composite, Bridge, Flyweight
+- `DecoratorOmarM`, `DecoratorPractica`, `AdapterAltair`, `Composite`, `Bridge`, `Flyweight`
