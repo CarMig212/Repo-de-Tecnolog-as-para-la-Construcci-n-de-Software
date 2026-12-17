@@ -1,0 +1,11 @@
+# Artefactos operativos (no son producto)
+CLAUDE.md
+SKILLS.md
+agentes/
+
+# Compilación y caché
+build/
+*.o
+*.out
+__pycache__/
+*.pyc

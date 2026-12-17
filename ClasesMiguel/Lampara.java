@@ -1,7 +1,12 @@
-package Exposicion1;
-public class Lampara implements ActivablePorRedstone{
+public class Lampara implements ActivablePorRedstone {
+
     @Override
-    public void activar() { System.out.println("Lampara se enciende e ilumina");}
+    public void activar(){
+        System.out.println("Lampara se enciende e ilumina");
+    }
     @Override
-    public void desactivar() { System.out.println("Lampara se apaga");}
+    public void desactivar() { 
+        System.out.println("Lampara se apaga");
+    }
+
 }

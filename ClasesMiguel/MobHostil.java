@@ -1,18 +1,24 @@
-package Exposicion1;
-public abstract class MobHostil {
-    String nombre;
-    int salud;
+public abstract class MobHostil { 
+    private String nombre; 
+    private int salud;
 
-public MobHostil(String nombre, int salud) {
-    this.nombre = nombre;
-    this.salud = salud;
-}
+    public MobHostil(String nombre, int salud) {
+        this.nombre = nombre;
+        this.salud = salud; 
+    }
 
-public void quemarEnLava() {
-    this.salud -= 5;
-    System.out.println(nombre + " se quema en la lava. Salud restante: " + salud + "HP");
-}
+    public String getNombre() {
+        return nombre;
+    }
 
-abstract void atacar();
+    public int getSalud() {
+        return salud;
+    }
 
+    public void quemarEnLava(){ 
+        this.salud -= 5; 
+        System.out.println("El mob hostil " + nombre + " ha perdido 5 puntos de salud, salud actual: " + salud);
+    }
+
+    public abstract void atacar(); 
 }

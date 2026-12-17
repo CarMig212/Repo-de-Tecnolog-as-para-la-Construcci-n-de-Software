@@ -1,11 +1,11 @@
 import random
 
-class ConexionWifi:
-    def __init__(self):
+class ConexionWiFi: 
+    def __init__(self): 
         self.red_conectada = None
         self.ip = None
 
-    def conectar(self, red):
+    def conectar(self, red): 
         self.red_conectada = red
         self.ip = f"192.168.1.{random.randint(10, 200)}"
 
@@ -13,21 +13,21 @@ class ConexionWifi:
         self.red_conectada = None
         self.ip = None
 
-class BateriaRecargable:
+class BateriaRecargable: 
 
-    def __init__(self, nivel_bateria = 100):
+    def __init__(self, nivel_bateria=100): 
         self.nivel_bateria = nivel_bateria
 
-    def cargar_bateria(self):
+    def cargar_bateria(self): 
         self.nivel_bateria = 100
 
-    def consumir_bateria (self, cantidad = 2):
-        if self.nivel_bateria > 0:
+    def consumir_bateria(self, cantidad=2): 
+        if self.nivel_bateria > 0: 
             self.nivel_bateria -= cantidad
-        if self.nivel_bateria <= 0:
-            self.nivel_bateria = 0
+        if self.nivel_bateria <= 0: 
+            self.nivel_bateria = 0 
 
-class SensorMovimiento:
-
-    def detectar_movimiento(self):
+class SensorMoviemiento: 
+    
+    def detectar_movimiento(self): 
         return random.choice([True, False, False, False])

@@ -1,17 +1,14 @@
-public class PayPal {
+public class PayPal implements MetodoPago {
+
     private String correo;
 
-    public PayPal(String correo){
+    public PayPal(String correo) {
         this.correo = correo;
     }
 
     @Override
-    public boolean validar(){
-        if (this.correo.contains( "@")){
-            return true;
-        } else {
-            return false;
-        }
+    public boolean validar() {
+        return this.correo.contains("@");
     }
 
     @Override

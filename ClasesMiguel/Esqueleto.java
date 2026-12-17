@@ -1,12 +1,10 @@
-package Exposicion1;
 public class Esqueleto extends MobHostil {
-
-    public Esqueleto() {
-        super("Esqueleto", 20);
+    public Esqueleto(){ 
+        super("Esqueleto1", 20); 
     }
-
+    
     @Override
-    void atacar() {
-        System.out.println("El Esqueleto te persigue y te ataca con su arco.");
+    public void atacar(){ 
+        System.out.println("El esqueleto te persigue y te ataca con su arco.");
     }
 }

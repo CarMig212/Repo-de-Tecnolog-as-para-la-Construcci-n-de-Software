@@ -1,5 +1,4 @@
-package Exposicion1;
-public interface ActivablePorRedstone {
-    void activar();
-    void desactivar();
+public interface ActivablePorRedstone { 
+    void activar(); 
+    void desactivar(); 
 }

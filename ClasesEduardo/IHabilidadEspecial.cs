@@ -1,4 +1,0 @@
-interface IHabilidadEspecial
-{
-    void UsarHabilidad ();
-}
